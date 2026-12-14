@@ -106,7 +106,7 @@ Some providers are located in the United States (RevenueCat, Resend, Google LLC)
 ## 7. How long we keep your data
 
 - Rooms, player lists and board state: 30 days after the room is created at most.
-- Anonymous ID, nickname, blocked players and Premium access: up to 90 days after your last use, or until your Premium access ends if later. Then automatic deletion, including at RevenueCat.
+- Anonymous ID, nickname, blocked players and Premium access: up to 90 days after your last use, or until your Premium access ends if later. Then automatic deletion, including at RevenueCat. An account with an active subscription is never deleted.
 - Live content (photo, drawings, answers): not stored on our servers.
 - Reports: 1 year. Copy of a reported drawing or photo: deleted as soon as the report is handled.
 - Technical logs: 7 days maximum.

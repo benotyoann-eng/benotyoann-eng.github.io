@@ -106,7 +106,7 @@ Certains prestataires sont situés aux États-Unis (RevenueCat, Resend, Google L
 ## 7. Combien de temps nous gardons tes données
 
 - Salons, listes de joueurs et état du plateau : 30 jours après la création du salon au maximum.
-- Identifiant anonyme, pseudonyme, joueurs bloqués et droit Premium : jusqu'à 90 jours après ta dernière utilisation, ou jusqu'à la fin de ton droit Premium si elle est plus tardive. Puis suppression automatique, y compris chez RevenueCat.
+- Identifiant anonyme, pseudonyme, joueurs bloqués et droit Premium : jusqu'à 90 jours après ta dernière utilisation, ou jusqu'à la fin de ton droit Premium si elle est plus tardive. Puis suppression automatique, y compris chez RevenueCat. Un compte avec un abonnement en cours n'est jamais effacé.
 - Contenus partagés en direct (photo, dessins, réponses) : pas enregistrés sur nos serveurs.
 - Signalements : 1 an. Copie d'un dessin ou d'une photo signalé : supprimée dès que le signalement est traité.
 - Journaux techniques : 7 jours au maximum.
