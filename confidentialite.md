@@ -59,7 +59,7 @@ Si tu signales un joueur, un contenu ou une publicité, nous recevons : les pseu
 - pour un dessin ou la photo de groupe : une copie réduite ;
 - pour une réponse du mode Hot : rien d'autre. Le texte de la réponse ne nous est jamais envoyé ;
 - pour une publicité : l'heure, l'emplacement de la publicité et ta description.
-Nous recevons ces signalements par e-mail, par l'intermédiaire de notre prestataire Resend.
+Nous recevons ces signalements sous forme de fiches privées dans notre espace GitHub (accès réservé à l'éditeur).
 Si tu bloques un joueur, nous enregistrons le lien entre vos deux identifiants anonymes pour qu'il ne puisse plus rejoindre tes salons.
 
 ### 3.8 Les données techniques
@@ -92,7 +92,7 @@ Nous ne vendons pas tes données. Nous ne prenons aucune décision automatisée 
 - Les autres joueurs de ton salon : ton pseudonyme, tes résultats, et les contenus que tu partages pendant la partie.
 - Supabase Inc. (hébergement de la base de données, identification anonyme, communication en temps réel). Serveurs situés dans l'Union européenne (Paris). Sous-traitant.
 - RevenueCat, Inc. (gestion des achats et des abonnements). États-Unis. Sous-traitant.
-- Resend (envoi des e-mails de signalement à l'éditeur). États-Unis. Sous-traitant.
+- GitHub, Inc. (réception privée des signalements par l'éditeur). États-Unis. Sous-traitant.
 - Google (Google Ireland Limited et Google LLC) pour les publicités AdMob. Pour les publicités personnalisées, Google agit comme responsable de traitement indépendant, selon ses propres règles : https://policies.google.com/privacy
 - Apple, pour la distribution de l'application et les paiements, selon ses propres règles : https://www.apple.com/fr/legal/privacy/
 - Les autorités, uniquement si la loi nous y oblige.
@@ -101,7 +101,7 @@ Chacun de ces prestataires s'engage par contrat à protéger tes données au moi
 
 ## 6. Transferts hors de l'Union européenne
 
-Certains prestataires sont situés aux États-Unis (RevenueCat, Resend, Google LLC) ou y ont leur maison mère (Supabase). Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne et, quand le prestataire y adhère, par le cadre de protection des données UE–États-Unis (Data Privacy Framework).
+Certains prestataires sont situés aux États-Unis (RevenueCat, GitHub, Google LLC) ou y ont leur maison mère (Supabase). Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne et, quand le prestataire y adhère, par le cadre de protection des données UE–États-Unis (Data Privacy Framework).
 
 ## 7. Combien de temps nous gardons tes données
 

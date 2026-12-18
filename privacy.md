@@ -59,7 +59,7 @@ If you report a player, content or an ad, we receive: the nicknames and anonymou
 - for a drawing or the group photo: a reduced copy;
 - for a Hot mode answer: nothing else. The text of the answer is never sent to us;
 - for an ad: the time, the ad placement and your description.
-We receive reports by email, through our provider Resend.
+We receive reports as private tickets in our GitHub workspace (access limited to the publisher).
 If you block a player, we store the link between your two anonymous IDs so they can no longer join your rooms.
 
 ### 3.8 Technical data
@@ -92,7 +92,7 @@ We don't sell your data. We make no automated decision with legal effects on you
 - Other players in your room: your nickname, your results, and the content you share during the game.
 - Supabase Inc. (database hosting, anonymous sign-in, real-time communication). Servers in the European Union (Paris). Processor.
 - RevenueCat, Inc. (purchase and subscription management). United States. Processor.
-- Resend (sending report emails to the publisher). United States. Processor.
+- GitHub, Inc. (private receipt of reports by the publisher). United States. Processor.
 - Google (Google Ireland Limited and Google LLC) for AdMob ads. For personalized ads, Google acts as an independent controller under its own policy: https://policies.google.com/privacy
 - Apple, for app distribution and payments, under its own policy: https://www.apple.com/legal/privacy/
 - Authorities, only when the law requires it.
@@ -101,7 +101,7 @@ Each of these providers is contractually bound to protect your data at least as 
 
 ## 6. Transfers outside the European Union
 
-Some providers are located in the United States (RevenueCat, Resend, Google LLC) or have their parent company there (Supabase). These transfers rely on the European Commission's Standard Contractual Clauses and, where the provider participates, on the EU-U.S. Data Privacy Framework.
+Some providers are located in the United States (RevenueCat, GitHub, Google LLC) or have their parent company there (Supabase). These transfers rely on the European Commission's Standard Contractual Clauses and, where the provider participates, on the EU-U.S. Data Privacy Framework.
 
 ## 7. How long we keep your data
 
